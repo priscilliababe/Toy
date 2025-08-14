@@ -1,0 +1,502 @@
+[
+    {
+        "q": "Who was the first President of the United States?",
+        "correct": "George Washington",
+        "wrong": ["Thomas Jefferson", "John Adams", "Benjamin Franklin", "James Madison"]
+    },
+    {
+        "q": "In which year did World War I begin?",
+        "correct": "1914",
+        "wrong": ["1912", "1916", "1918", "1920"]
+    },
+    {
+        "q": "Who was the first emperor of Rome?",
+        "correct": "Augustus",
+        "wrong": ["Julius Caesar", "Nero", "Caligula", "Tiberius"]
+    },
+    {
+        "q": "Which ancient civilization built the pyramids?",
+        "correct": "Egyptians",
+        "wrong": ["Romans", "Greeks", "Mesopotamians", "Mayans"]
+    },
+    {
+        "q": "The Cold War was primarily between which two nations?",
+        "correct": "USA and USSR",
+        "wrong": ["USA and China", "USA and Germany", "UK and USSR", "France and USSR"]
+    },
+    {
+        "q": "Who was known as the Maid of Orléans?",
+        "correct": "Joan of Arc",
+        "wrong": ["Catherine the Great", "Marie Antoinette", "Elizabeth I", "Cleopatra"]
+    },
+    {
+        "q": "Which empire was ruled by Genghis Khan?",
+        "correct": "Mongol Empire",
+        "wrong": ["Ottoman Empire", "Roman Empire", "Persian Empire", "Byzantine Empire"]
+    },
+    {
+        "q": "Which war was fought between the North and South regions in the United States?",
+        "correct": "American Civil War",
+        "wrong": ["War of 1812", "Revolutionary War", "Vietnam War", "Korean War"]
+    },
+    {
+        "q": "In which year did the Berlin Wall fall?",
+        "correct": "1989",
+        "wrong": ["1985", "1990", "1991", "1987"]
+    },
+    {
+        "q": "Who was the first man to step on the Moon?",
+        "correct": "Neil Armstrong",
+        "wrong": ["Buzz Aldrin", "Michael Collins", "Yuri Gagarin", "Alan Shepard"]
+    },
+    {
+        "q": "What was the name of the ship that carried the Pilgrims to America in 1620?",
+        "correct": "Mayflower",
+        "wrong": ["Santa Maria", "Endeavour", "Discovery", "Beagle"]
+    },
+    {
+        "q": "Which famous leader delivered the 'I Have a Dream' speech?",
+        "correct": "Martin Luther King Jr.",
+        "wrong": ["Malcolm X", "Nelson Mandela", "Barack Obama", "John F. Kennedy"]
+    },
+    {
+        "q": "Who painted the Mona Lisa?",
+        "correct": "Leonardo da Vinci",
+        "wrong": ["Michelangelo", "Raphael", "Donatello", "Caravaggio"]
+    },
+    {
+        "q": "In which year did the Titanic sink?",
+        "correct": "1912",
+        "wrong": ["1910", "1914", "1915", "1908"]
+    },
+    {
+        "q": "Which empire was known as the 'Sick Man of Europe' in the 19th century?",
+        "correct": "Ottoman Empire",
+        "wrong": ["Austro-Hungarian Empire", "Russian Empire", "Spanish Empire", "French Empire"]
+    },
+    {
+        "q": "Who discovered America in 1492?",
+        "correct": "Christopher Columbus",
+        "wrong": ["Leif Erikson", "Ferdinand Magellan", "Amerigo Vespucci", "John Cabot"]
+    },
+    {
+        "q": "Which battle marked the end of Napoleon's rule in France?",
+        "correct": "Battle of Waterloo",
+        "wrong": ["Battle of Trafalgar", "Battle of Austerlitz", "Battle of Leipzig", "Battle of Borodino"]
+    },
+    {
+        "q": "Who was the first female Prime Minister of the United Kingdom?",
+        "correct": "Margaret Thatcher",
+        "wrong": ["Theresa May", "Angela Merkel", "Indira Gandhi", "Golda Meir"]
+    },
+    {
+        "q": "What was the capital of the Byzantine Empire?",
+        "correct": "Constantinople",
+        "wrong": ["Rome", "Athens", "Alexandria", "Carthage"]
+    },
+    {
+        "q": "Which war was sparked by the assassination of Archduke Franz Ferdinand?",
+        "correct": "World War I",
+        "wrong": ["World War II", "Crimean War", "Seven Years' War", "Boer War"]
+    },
+    {
+        "q": "Who was the British Prime Minister during most of World War II?",
+        "correct": "Winston Churchill",
+        "wrong": ["Neville Chamberlain", "Clement Attlee", "Stanley Baldwin", "Anthony Eden"]
+    },
+    {
+        "q": "Which civilization invented democracy?",
+        "correct": "Ancient Greece",
+        "wrong": ["Romans", "Egyptians", "Chinese", "Mesopotamians"]
+    },
+    {
+        "q": "Who was the first President of independent South Africa?",
+        "correct": "Nelson Mandela",
+        "wrong": ["Jacob Zuma", "Thabo Mbeki", "Cyril Ramaphosa", "Desmond Tutu"]
+    },
+    {
+        "q": "What wall divided East and West Berlin during the Cold War?",
+        "correct": "Berlin Wall",
+        "wrong": ["Great Wall", "Iron Curtain", "Wall of Europe", "Rhine Wall"]
+    },
+    {
+        "q": "In which year did World War II end?",
+        "correct": "1945",
+        "wrong": ["1942", "1944", "1946", "1947"]
+    },
+    {
+        "q": "Who was the longest-reigning Queen of England before Queen Elizabeth II?",
+        "correct": "Queen Victoria",
+        "wrong": ["Elizabeth I", "Anne", "Mary I", "Catherine of Aragon"]
+    },
+    {
+        "q": "Which ancient wonder was located in Babylon?",
+        "correct": "Hanging Gardens",
+        "wrong": ["Colossus of Rhodes", "Great Pyramid", "Lighthouse of Alexandria", "Statue of Zeus"]
+    },
+    {
+        "q": "Who was assassinated on the Ides of March, 44 BC?",
+        "correct": "Julius Caesar",
+        "wrong": ["Augustus", "Brutus", "Cicero", "Pompey"]
+    },
+    {
+        "q": "The Great Fire of London happened in which year?",
+        "correct": "1666",
+        "wrong": ["1655", "1670", "1688", "1700"]
+    },
+    {
+        "q": "Who was the first man in space?",
+        "correct": "Yuri Gagarin",
+        "wrong": ["Neil Armstrong", "Alan Shepard", "John Glenn", "Buzz Aldrin"]
+    },
+    {
+        "q": "Which empire built Machu Picchu?",
+        "correct": "Inca Empire",
+        "wrong": ["Maya Empire", "Aztec Empire", "Olmec Civilization", "Toltec Civilization"]
+    },
+    {
+        "q": "Who was the British king during the American Revolution?",
+        "correct": "King George III",
+        "wrong": ["King George II", "King George IV", "King William IV", "King James II"]
+    },
+    {
+        "q": "Which treaty ended World War I?",
+        "correct": "Treaty of Versailles",
+        "wrong": ["Treaty of Paris", "Treaty of Tordesillas", "Treaty of Brest-Litovsk", "Treaty of Ghent"]
+    },
+    {
+        "q": "Who was the founder of the Ottoman Empire?",
+        "correct": "Osman I",
+        "wrong": ["Suleiman", "Mehmed II", "Selim I", "Bayezid I"]
+    },
+    {
+        "q": "Which explorer completed the first circumnavigation of the globe?",
+        "correct": "Ferdinand Magellan",
+        "wrong": ["Christopher Columbus", "James Cook", "Marco Polo", "Francis Drake"]
+    },
+    {
+        "q": "Who was the first emperor of China?",
+        "correct": "Qin Shi Huang",
+        "wrong": ["Sun Yat-sen", "Mao Zedong", "Han Wudi", "Tang Taizong"]
+    },
+    {
+        "q": "What year did the French Revolution begin?",
+        "correct": "1789",
+        "wrong": ["1776", "1792", "1800", "1812"]
+    },
+    {
+        "q": "Which city was destroyed by Mount Vesuvius in AD 79?",
+        "correct": "Pompeii",
+        "wrong": ["Rome", "Athens", "Herculaneum", "Carthage"]
+    },
+    {
+        "q": "Who was the leader of the Soviet Union during World War II?",
+        "correct": "Joseph Stalin",
+        "wrong": ["Vladimir Lenin", "Nikita Khrushchev", "Leon Trotsky", "Mikhail Gorbachev"]
+    },
+    {
+        "q": "Which war was fought between the British and the Zulus in 1879?",
+        "correct": "Anglo-Zulu War",
+        "wrong": ["Boer War", "Crimean War", "Seven Years' War", "Napoleonic Wars"]
+    },
+    {
+        "q": "Who was the last Pharaoh of Egypt?",
+        "correct": "Cleopatra VII",
+        "wrong": ["Nefertiti", "Tutankhamun", "Ramses II", "Akhenaten"]
+    },
+    {
+        "q": "What was the ancient name of Iraq?",
+        "correct": "Mesopotamia",
+        "wrong": ["Persia", "Babylon", "Assyria", "Sumeria"]
+    },
+    {
+        "q": "Who discovered penicillin in 1928?",
+        "correct": "Alexander Fleming",
+        "wrong": ["Louis Pasteur", "Robert Koch", "Joseph Lister", "Edward Jenner"]
+    },
+    {
+        "q": "Which U.S. President abolished slavery?",
+        "correct": "Abraham Lincoln",
+        "wrong": ["George Washington", "Theodore Roosevelt", "Andrew Johnson", "Ulysses S. Grant"]
+    },
+    {
+        "q": "What wall was built by a Chinese emperor to protect against invasions?",
+        "correct": "Great Wall of China",
+        "wrong": ["Berlin Wall", "Hadrian’s Wall", "Iron Curtain", "Silk Road"]
+    },
+    {
+        "q": "Who was the first woman to fly solo across the Atlantic?",
+        "correct": "Amelia Earhart",
+        "wrong": ["Valentina Tereshkova", "Bessie Coleman", "Harriet Quimby", "Sally Ride"]
+    },
+    {
+        "q": "Which battle in 1066 changed English history?",
+        "correct": "Battle of Hastings",
+        "wrong": ["Battle of Agincourt", "Battle of Bosworth", "Battle of Bannockburn", "Battle of Stamford Bridge"]
+    },
+    {
+        "q": "Who was the first President of Nigeria?",
+        "correct": "Nnamdi Azikiwe",
+        "wrong": ["Obafemi Awolowo", "Yakubu Gowon", "Olusegun Obasanjo", "Ahmadu Bello"]
+    },
+    {
+        "q": "Which African country was formerly known as Abyssinia?",
+        "correct": "Ethiopia",
+        "wrong": ["Sudan", "Somalia", "Eritrea", "Kenya"]
+    },
+    {
+        "q": "Who invented the printing press?",
+        "correct": "Johannes Gutenberg",
+        "wrong": ["Leonardo da Vinci", "Isaac Newton", "Benjamin Franklin", "Galileo Galilei"]
+    }, 
+    {
+        "q": "Who was the first President of the United States?",
+        "correct": "George Washington",
+        "wrong": ["Thomas Jefferson", "Abraham Lincoln", "John Adams", "James Madison"]
+    },
+    {
+        "q": "In which year did World War I begin?",
+        "correct": "1914",
+        "wrong": ["1912", "1916", "1918", "1920"]
+    },
+    {
+        "q": "The Great Wall of China was primarily built to protect against which group?",
+        "correct": "Mongols",
+        "wrong": ["Japanese", "Huns", "Turks", "Russians"]
+    },
+    {
+        "q": "Who was the British Prime Minister during most of World War II?",
+        "correct": "Winston Churchill",
+        "wrong": ["Neville Chamberlain", "Clement Attlee", "Stanley Baldwin", "Anthony Eden"]
+    },
+    {
+        "q": "The Cold War was primarily between which two superpowers?",
+        "correct": "USA and USSR",
+        "wrong": ["USA and China", "USSR and Germany", "USA and Japan", "USSR and UK"]
+    },
+    {
+        "q": "In which city was the Titanic built?",
+        "correct": "Belfast",
+        "wrong": ["Liverpool", "Glasgow", "London", "Southampton"]
+    },
+    {
+        "q": "Who was the last Tsar of Russia?",
+        "correct": "Nicholas II",
+        "wrong": ["Alexander III", "Peter the Great", "Ivan the Terrible", "Michael I"]
+    },
+    {
+        "q": "Which empire was ruled by Genghis Khan?",
+        "correct": "Mongol Empire",
+        "wrong": ["Ottoman Empire", "Roman Empire", "Persian Empire", "Chinese Empire"]
+    },
+    {
+        "q": "The Berlin Wall fell in which year?",
+        "correct": "1989",
+        "wrong": ["1987", "1990", "1991", "1985"]
+    },
+    {
+        "q": "Who was the first Emperor of Rome?",
+        "correct": "Augustus",
+        "wrong": ["Julius Caesar", "Nero", "Tiberius", "Caligula"]
+    },
+    {
+        "q": "Which country gifted the Statue of Liberty to the USA?",
+        "correct": "France",
+        "wrong": ["UK", "Germany", "Spain", "Italy"]
+    },
+    {
+        "q": "Who was assassinated in Sarajevo in 1914, triggering WWI?",
+        "correct": "Archduke Franz Ferdinand",
+        "wrong": ["Kaiser Wilhelm II", "Tsar Nicholas II", "Gavrilo Princip", "King George V"]
+    },
+    {
+        "q": "What was the name of the ship on which the Pilgrims traveled to America in 1620?",
+        "correct": "Mayflower",
+        "wrong": ["Santa Maria", "Endeavour", "Discovery", "Victoria"]
+    },
+    {
+        "q": "The ancient city of Carthage is located in which modern country?",
+        "correct": "Tunisia",
+        "wrong": ["Morocco", "Libya", "Egypt", "Algeria"]
+    },
+    {
+        "q": "Who was the leader of Nazi Germany?",
+        "correct": "Adolf Hitler",
+        "wrong": ["Joseph Stalin", "Benito Mussolini", "Hermann Göring", "Erwin Rommel"]
+    },
+    {
+        "q": "The French Revolution began in which year?",
+        "correct": "1789",
+        "wrong": ["1776", "1799", "1804", "1765"]
+    },
+    {
+        "q": "Who was the first man to orbit the Earth?",
+        "correct": "Yuri Gagarin",
+        "wrong": ["Neil Armstrong", "Buzz Aldrin", "Alan Shepard", "John Glenn"]
+    },
+    {
+        "q": "Which battle marked the end of Napoleon’s rule in France?",
+        "correct": "Battle of Waterloo",
+        "wrong": ["Battle of Leipzig", "Battle of Trafalgar", "Battle of Austerlitz", "Battle of Borodino"]
+    },
+    {
+        "q": "Who discovered penicillin?",
+        "correct": "Alexander Fleming",
+        "wrong": ["Louis Pasteur", "Joseph Lister", "Edward Jenner", "Robert Koch"]
+    },
+    {
+        "q": "What was the capital of the Byzantine Empire?",
+        "correct": "Constantinople",
+        "wrong": ["Athens", "Rome", "Alexandria", "Antioch"]
+    },
+    {
+        "q": "Who was the first woman to fly solo across the Atlantic Ocean?",
+        "correct": "Amelia Earhart",
+        "wrong": ["Harriet Quimby", "Bessie Coleman", "Valentina Tereshkova", "Jacqueline Cochran"]
+    },
+    {
+        "q": "Which ancient civilization built Machu Picchu?",
+        "correct": "Inca",
+        "wrong": ["Maya", "Aztec", "Olmec", "Toltec"]
+    },
+    {
+        "q": "Who painted the Mona Lisa?",
+        "correct": "Leonardo da Vinci",
+        "wrong": ["Michelangelo", "Raphael", "Caravaggio", "Donatello"]
+    },
+    {
+        "q": "In which year did the American Civil War begin?",
+        "correct": "1861",
+        "wrong": ["1855", "1865", "1870", "1850"]
+    },
+    {
+        "q": "Which leader introduced the New Deal in the USA?",
+        "correct": "Franklin D. Roosevelt",
+        "wrong": ["Theodore Roosevelt", "Harry Truman", "Woodrow Wilson", "Herbert Hoover"]
+    },
+    {
+        "q": "Which civilization invented cuneiform writing?",
+        "correct": "Sumerians",
+        "wrong": ["Egyptians", "Phoenicians", "Babylonians", "Persians"]
+    },
+    {
+        "q": "The Great Fire of London occurred in which year?",
+        "correct": "1666",
+        "wrong": ["1655", "1675", "1688", "1642"]
+    },
+    {
+        "q": "Who was the first person to reach the South Pole?",
+        "correct": "Roald Amundsen",
+        "wrong": ["Robert Falcon Scott", "Ernest Shackleton", "Edmund Hillary", "James Cook"]
+    },
+    {
+        "q": "What was the name of the first human civilization?",
+        "correct": "Sumer",
+        "wrong": ["Babylon", "Egypt", "Indus Valley", "Minoan"]
+    },
+    {
+        "q": "Who was the famous queen of ancient Egypt?",
+        "correct": "Cleopatra",
+        "wrong": ["Nefertiti", "Hatshepsut", "Arsinoe", "Merneith"]
+    },
+    {
+        "q": "The atomic bombs were dropped on which Japanese cities?",
+        "correct": "Hiroshima and Nagasaki",
+        "wrong": ["Tokyo and Osaka", "Kyoto and Kobe", "Nagasaki and Sapporo", "Hiroshima and Kyoto"]
+    },
+    {
+        "q": "Who was known as the Maid of Orléans?",
+        "correct": "Joan of Arc",
+        "wrong": ["Catherine de Medici", "Eleanor of Aquitaine", "Marie Antoinette", "Anne of Brittany"]
+    },
+    {
+        "q": "The Black Death killed millions of people in which century?",
+        "correct": "14th century",
+        "wrong": ["12th century", "13th century", "15th century", "16th century"]
+    },
+    {
+        "q": "Who was the first man to step on the Moon?",
+        "correct": "Neil Armstrong",
+        "wrong": ["Buzz Aldrin", "Yuri Gagarin", "Michael Collins", "John Glenn"]
+    },
+    {
+        "q": "Which war was fought between the North and South regions of the USA?",
+        "correct": "Civil War",
+        "wrong": ["Revolutionary War", "War of 1812", "Spanish-American War", "Cold War"]
+    },
+    {
+        "q": "Who founded the Ottoman Empire?",
+        "correct": "Osman I",
+        "wrong": ["Mehmed II", "Suleiman the Magnificent", "Selim I", "Murad I"]
+    },
+    {
+        "q": "In which year did India gain independence?",
+        "correct": "1947",
+        "wrong": ["1945", "1950", "1952", "1939"]
+    },
+    {
+        "q": "Who was the British monarch during World War I?",
+        "correct": "George V",
+        "wrong": ["Edward VII", "George VI", "Edward VIII", "Victoria"]
+    },
+    {
+        "q": "Which civilization built the pyramids?",
+        "correct": "Egyptians",
+        "wrong": ["Sumerians", "Romans", "Mayans", "Greeks"]
+    },
+    {
+        "q": "Who was the first person to circumnavigate the globe?",
+        "correct": "Ferdinand Magellan’s crew",
+        "wrong": ["Christopher Columbus", "James Cook", "Amerigo Vespucci", "Marco Polo"]
+    },
+    {
+        "q": "Which empire was ruled by Julius Caesar?",
+        "correct": "Roman Empire",
+        "wrong": ["Greek Empire", "Ottoman Empire", "Persian Empire", "Byzantine Empire"]
+    },
+    {
+        "q": "What year did the Berlin Airlift begin?",
+        "correct": "1948",
+        "wrong": ["1945", "1947", "1950", "1952"]
+    },
+    {
+        "q": "Who invented the telephone?",
+        "correct": "Alexander Graham Bell",
+        "wrong": ["Thomas Edison", "Nikola Tesla", "Guglielmo Marconi", "Samuel Morse"]
+    },
+    {
+        "q": "Which war ended with the Treaty of Versailles?",
+        "correct": "World War I",
+        "wrong": ["World War II", "Franco-Prussian War", "Napoleonic Wars", "Crimean War"]
+    },
+    {
+        "q": "Who was the first African-American President of the United States?",
+        "correct": "Barack Obama",
+        "wrong": ["Martin Luther King Jr.", "Jesse Jackson", "Colin Powell", "Thurgood Marshall"]
+    },
+    {
+        "q": "What year did Christopher Columbus first sail to the Americas?",
+        "correct": "1492",
+        "wrong": ["1488", "1498", "1501", "1475"]
+    },
+    {
+        "q": "Which empire was known as the “Empire on which the sun never sets”?",
+        "correct": "British Empire",
+        "wrong": ["Roman Empire", "Ottoman Empire", "Spanish Empire", "Mongol Empire"]
+    },
+    {
+        "q": "Who discovered America (for Europe)?",
+        "correct": "Christopher Columbus",
+        "wrong": ["Leif Erikson", "Marco Polo", "Amerigo Vespucci", "Vasco da Gama"]
+    },
+    {
+        "q": "The Hundred Years’ War was fought between which two countries?",
+        "correct": "England and France",
+        "wrong": ["Spain and France", "England and Germany", "France and Italy", "England and Spain"]
+    },
+    {
+        "q": "Who was the first person to propose the heliocentric model of the universe?",
+        "correct": "Nicolaus Copernicus",
+        "wrong": ["Galileo Galilei", "Johannes Kepler", "Aristotle", "Ptolemy"]
+    }
+]
